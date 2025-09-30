@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment#4 - Responsive Web Design</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ✅ Task 3: Bootstrap Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">MyPortfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ✅ Task 0: Responsive Typography -->
+  <header class="text-center p-4">
+    <h1>Responsive Typography Example</h1>
+    <p>This text will resize depending on device screen (mobile / tablet / desktop).</p>
+  </header>
+
+  <!-- ✅ Task 1: Responsive Layout (Boxes with media queries only) -->
+  <section class="boxes container mb-5">
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+  </section>
+
+  <!-- ✅ Task 2: Bootstrap Grid -->
+  <section class="container mb-5">
+    <div class="row">
+      <div class="col-lg-4 col-md-6 col-12 bg-primary text-white p-3">Column 1</div>
+      <div class="col-lg-4 col-md-6 col-12 bg-success text-white p-3">Column 2</div>
+      <div class="col-lg-4 col-md-12 col-12 bg-danger text-white p-3">Column 3</div>
+    </div>
+  </section>
+
+  <!-- ✅ Task 4: Portfolio Page -->
+  <main class="container">
+    <div class="row">
+      <!-- Projects -->
+      <div class="col-lg-8 col-md-7 col-12">
+        <div class="row g-3">
+          <div class="col-md-6 col-12">
+            <div class="card p-3">
+              <h5>Project 1: Weather Dashboard</h5>
+              <p>A web page showing temperature, humidity, and wind speed for different cities with live updates.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-12">
+            <div class="card p-3">
+              <h5><buttom>Project 2: Nature Photo Gallery</buttom></h5>
+              <p>Created a responsive gallery of landscapes, mountains, and forests using Bootstrap grid system.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-12">
+            <div class="card p-3">
+              <h5>Project 3: Climate Change Facts</h5>
+              <p>Developed an informational page with statistics, charts, and tips for eco-friendly lifestyle.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <div class="col-lg-4 col-md-5 col-12">
+        <div class="card p-3 mb-3">
+          <h5>About Me</h5>
+          <p>Hello! My name is Ordabek Marzhan. I am from Kazakhstan and currently studying at Astana IT University. 
+I am passionate about skiing, traveling, and exploring philosophical, ethical, and political topics. 
+In the future, I plan to become a lawyer. Right now, I am also learning web development and working on responsive design projects</p>
+        </div>
+        <div class="card p-3">
+          <h5>Contact</h5>
+          <p>Email: marzhanordabek@mail.com</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ✅ Footer -->
+  <footer class="bg-dark text-white text-center p-3 mt-4">
+    © 2025 Marzhan Ordabek
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+/* ✅ General styles */
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* ✅ Task 0: Responsive Typography */
+@media (max-width: 600px) {
+  h1 { font-size: 20px; }
+  p { font-size: 14px; }
+}
+
+@media (min-width: 601px) and (max-width: 992px) {
+  h1 { font-size: 28px; }
+  p { font-size: 18px; }
+}
+
+@media (min-width: 993px) {
+  h1 { font-size: 36px; }
+  p { font-size: 20px; }
+}
+
+/* ✅ Task 1: Responsive Layout (Boxes) */
+.boxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.box {
+  background: lightblue;
+  border: 1px solid #333;
+  padding: 30px;
+  flex: 1;
+  text-align: center;
+}
+
+@media (min-width: 993px) {
+  .box { flex: 1 1 30%; }
+}
+
+@media (min-width: 601px) and (max-width: 992px) {
+  .box { flex: 1 1 45%; }
+}
+
+@media (max-width: 600px) {
+  .box { flex: 1 1 100%; }
+}
+
+/* ✅ Task 4: Portfolio cards */
+.card {
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
